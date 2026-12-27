@@ -1,11 +1,11 @@
-# Hi, I'm Odisseas. 👋
+# Hi, I’m Odisseas M. Karypis
 
-I love building nice things that actually help people. Always trying to keep things **simple, practical, and honest.** I don't like over-complicating projects with "fancy" words or unnecessary tech.
+I’m a digital business strategist and the founder of Webpartner. I build websites, online stores, and tools that make everyday work easier. I keep things simple, practical, and honest.
 
----
+I organize Vibe & Build workshops where people turn ideas into working apps. I also help local builders get started with Codex through OpenAI’s Codex Ambassador Program.
 
-### 🚀 What I’m working on
-* **Current Focus:** Building tools that solve real-world problems.
-* **Learning:** Always looking for better ways.
-* **Goal:** Make 1 person's life a bit better.
-* **Philosophy:** If it's too complicated to explain, it’s too complicated to use.
+## Find me online
+
+- [Personal website](https://odisseasmk.com)
+- [Webpartner](https://webpartner.gr)
+- [Vibe & Build](https://vibeandbuild.gr)
